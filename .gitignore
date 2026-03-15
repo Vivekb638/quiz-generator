@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+.installed.cfg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables (NEVER commit this)
+.env
+*.env
+
+# Uploads folder (videos can be huge)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Whisper model cache (downloaded automatically, no need to commit)
+~/.cache/whisper/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# React build output
+frontend/dist/
+frontend/build/
+
+# Docker
+.docker/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+uvicorn.log
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
